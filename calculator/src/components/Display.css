@@ -1,0 +1,36 @@
+.display-container {
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 16px;
+    padding: 20px;
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    height: 120px;
+    overflow: hidden;
+}
+
+.result-display {
+    min-height: 24px;
+    margin-bottom: 8px;
+}
+
+.result-text {
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 1.2rem;
+}
+
+.input-display {
+    font-size: 2.5rem;
+    font-weight: 600;
+    white-space: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+    /* Hide scrollbar */
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.input-display::-webkit-scrollbar {
+    display: none;
+}
